@@ -1,0 +1,65 @@
+MICHAEL ANDERSON
+Senior .NET Developer
+
+Seattle, WA | (206) 555-1234 | michael.anderson@email.com | linkedin.com/in/michaeanderson
+
+PROFESSIONAL SUMMARY
+Results-driven Senior .NET Developer with 7+ years of experience designing and implementing enterprise-level applications. Proven expertise in C#, ASP.NET Core, microservices architecture, and Azure cloud services. Strong track record of delivering scalable solutions and mentoring junior developers.
+
+TECHNICAL SKILLS
+Programming Languages: C#, JavaScript, TypeScript, SQL, PowerShell
+Frameworks & Technologies: .NET Core, ASP.NET Core, Entity Framework Core, Web API, MVC, SignalR
+Cloud & DevOps: Microsoft Azure, Azure DevOps, Docker, Kubernetes, CI/CD, Git
+Databases: SQL Server, PostgreSQL, MongoDB, Redis, Cosmos DB
+Tools & Methodologies: Visual Studio, VS Code, SOLID Principles, Design Patterns, Agile/Scrum, TDD, Microservices
+Testing: xUnit, NUnit, Moq, Integration Testing
+
+PROFESSIONAL EXPERIENCE
+
+Senior .NET Developer | TechVision Solutions | Seattle, WA
+January 2020 - Present
+• Led development of microservices-based e-commerce platform serving 500K+ users, resulting in 40% improved performance
+• Architected and implemented RESTful APIs using ASP.NET Core 6.0 with clean architecture principles
+• Designed and deployed containerized applications to Azure Kubernetes Service (AKS)
+• Mentored team of 3 junior developers, conducting code reviews and promoting best practices
+• Implemented CI/CD pipelines using Azure DevOps, reducing deployment time by 60%
+• Integrated Azure Service Bus for asynchronous messaging between microservices
+• Optimized database queries and implemented caching strategies with Redis, improving response time by 35%
+
+.NET Developer | CloudSoft Inc. | Seattle, WA
+March 2018 - December 2019
+• Developed and maintained enterprise CRM system using ASP.NET Core and Angular
+• Implemented Entity Framework Core with Code-First approach for data access layer
+• Created reusable component library reducing development time by 25%
+• Collaborated with cross-functional teams to gather requirements and deliver solutions
+• Implemented authentication and authorization using IdentityServer4 and JWT
+• Wrote comprehensive unit tests achieving 85% code coverage
+
+Junior .NET Developer | DataCorp Systems | Portland, OR
+June 2016 - February 2018
+• Developed web applications using ASP.NET MVC and SQL Server
+• Participated in Agile development process with 2-week sprints
+• Fixed bugs and implemented new features based on user feedback
+• Created technical documentation and user guides
+• Assisted in database design and optimization
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Washington | Seattle, WA | 2016
+GPA: 3.7/4.0
+
+CERTIFICATIONS
+• Microsoft Certified: Azure Developer Associate (2022)
+• Microsoft Certified: Azure Fundamentals (2021)
+
+PROJECTS
+Inventory Management System
+• Built real-time inventory tracking system using ASP.NET Core, SignalR, and SQL Server
+• Implemented barcode scanning integration and automated reporting features
+• Reduced inventory discrepancies by 45%
+
+ADDITIONAL SKILLS
+• Excellent problem-solving and analytical abilities
+• Strong communication and teamwork skills
+• Quick learner with passion for new technologies
+• Experience presenting technical concepts to non-technical stakeholders

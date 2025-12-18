@@ -1,0 +1,48 @@
+SENIOR FRONT-END DEVELOPER
+
+Company: DigitalWave Solutions
+Location: Remote
+Employment Type: Full-time
+Salary Range: $110,000 - $145,000
+
+ABOUT THE ROLE:
+Join our innovative team as a Senior Front-End Developer. You'll build beautiful, responsive, and performant user interfaces that delight our customers and drive business growth.
+
+REQUIRED SKILLS:
+- 5+ years of professional front-end development experience
+- Expert knowledge of JavaScript/TypeScript
+- Strong experience with React.js and modern React patterns (Hooks, Context API)
+- Proficiency in HTML5, CSS3, and responsive design
+- Experience with state management (Redux, MobX, or Zustand)
+- Knowledge of modern CSS frameworks (Tailwind CSS, Styled Components)
+- Experience with RESTful APIs and GraphQL
+- Proficiency in Git and modern development workflows
+- Understanding of web performance optimization
+
+PREFERRED SKILLS:
+- Experience with Next.js or other React frameworks
+- Knowledge of testing frameworks (Jest, React Testing Library, Cypress)
+- Familiarity with CI/CD pipelines
+- Experience with design systems and component libraries
+- Knowledge of accessibility standards (WCAG 2.1)
+- Experience with TypeScript in production applications
+- Understanding of SEO best practices
+- Familiarity with micro-frontends architecture
+
+RESPONSIBILITIES:
+- Develop high-quality, reusable React components
+- Collaborate with UX/UI designers to implement pixel-perfect designs
+- Optimize application performance and user experience
+- Write clean, maintainable, and well-documented code
+- Participate in code reviews and mentor junior developers
+- Work with backend developers to integrate APIs
+- Ensure cross-browser compatibility and responsiveness
+- Stay updated with latest front-end technologies and trends
+
+QUALIFICATIONS:
+- Bachelor's degree in Computer Science or related field
+- 5+ years of experience in front-end development
+- Strong portfolio demonstrating front-end expertise
+- Excellent problem-solving skills
+- Strong communication and collaboration abilities
+- Experience working in Agile environments

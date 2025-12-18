@@ -1,0 +1,47 @@
+.NET TECH LEAD
+
+Company: InnovateTech Corp
+Location: Hybrid - Seattle, WA
+Employment Type: Full-time
+Salary Range: $150,000 - $190,000
+
+ABOUT THE ROLE:
+We are looking for an experienced .NET Tech Lead to guide our development team and drive technical excellence. You will be responsible for architectural decisions, mentoring developers, and ensuring delivery of high-quality software solutions.
+
+REQUIRED SKILLS:
+- 8+ years of experience in .NET development
+- 3+ years in a technical leadership role
+- Expert knowledge of C#, .NET Core, and ASP.NET Core
+- Strong experience with microservices architecture and distributed systems
+- Proficiency in Azure cloud platform and DevOps practices
+- Experience with Docker, Kubernetes, and containerization
+- Strong understanding of software architecture patterns (CQRS, Event Sourcing, DDD)
+- Experience with SQL and NoSQL databases
+- Expertise in CI/CD pipelines and automated testing
+
+PREFERRED SKILLS:
+- Experience with Event-Driven Architecture
+- Knowledge of message brokers (Kafka, RabbitMQ, Azure Service Bus)
+- Familiarity with front-end technologies (Angular, React, Blazor)
+- Experience with performance optimization and scalability
+- Knowledge of security best practices and OAuth/OIDC
+- Experience with Infrastructure as Code (Terraform, ARM templates)
+- Certifications: Azure Solutions Architect, Microsoft Certified: DevOps Engineer
+
+RESPONSIBILITIES:
+- Lead and mentor a team of 5-8 developers
+- Design and architect scalable software solutions
+- Make key technical decisions and technology choices
+- Conduct code reviews and ensure code quality standards
+- Collaborate with product managers and stakeholders
+- Drive best practices and technical excellence
+- Troubleshoot complex technical issues
+- Participate in hiring and team building
+
+QUALIFICATIONS:
+- Bachelor's or Master's degree in Computer Science
+- 8+ years of professional software development experience
+- Proven track record of leading technical teams
+- Excellent communication and leadership skills
+- Experience with Agile/Scrum methodologies
+- Strong problem-solving and analytical abilities

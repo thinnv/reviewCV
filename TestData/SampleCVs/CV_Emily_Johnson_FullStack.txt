@@ -1,0 +1,82 @@
+EMILY JOHNSON
+Full Stack Developer (.NET + React)
+
+Boston, MA | (617) 555-3691 | emily.johnson@email.com | github.com/emilyjohnson
+
+PROFESSIONAL SUMMARY
+Versatile Full Stack Developer with 5+ years of experience building end-to-end web applications. Proficient in .NET Core backend development and modern React front-end. Strong problem-solving skills with a focus on delivering high-quality, scalable solutions.
+
+TECHNICAL SKILLS
+Backend: C#, .NET Core, ASP.NET Core Web API, Entity Framework Core, LINQ
+Frontend: React.js, TypeScript, JavaScript, HTML5, CSS3, Redux, React Router
+Databases: SQL Server, PostgreSQL, MongoDB
+Cloud & DevOps: Azure, Docker, Azure DevOps, CI/CD, Git, GitHub
+Tools: Visual Studio, VS Code, Postman, Swagger, npm/yarn
+Testing: xUnit, Moq, Jest, React Testing Library
+Other: RESTful APIs, SignalR, JWT Authentication, Agile/Scrum
+
+PROFESSIONAL EXPERIENCE
+
+Full Stack Developer | DataCore Solutions | Boston, MA
+March 2021 - Present
+• Develop and maintain enterprise web applications using .NET Core and React
+• Design and implement RESTful APIs using ASP.NET Core 6.0 with repository pattern
+• Build responsive user interfaces with React, TypeScript, and Material-UI
+• Implement authentication and authorization using JWT and refresh tokens
+• Optimize database queries and design efficient database schemas
+• Write unit and integration tests maintaining 80%+ code coverage
+• Participate in code reviews and contribute to technical documentation
+• Collaborate with product team to refine requirements and user stories
+• Deploy applications to Azure App Service with automated CI/CD pipelines
+
+Software Developer | TechBridge Inc. | Boston, MA
+July 2019 - February 2021
+• Developed full-stack features for CRM system using ASP.NET Core and Angular
+• Created reusable API endpoints following RESTful conventions
+• Implemented data validation on both client and server sides
+• Integrated third-party services and APIs
+• Performed bug fixes and application maintenance
+• Participated in daily standups and sprint planning meetings
+• Documented API specifications using Swagger/OpenAPI
+
+Junior Developer | StartUp Ventures | Cambridge, MA
+June 2018 - June 2019
+• Assisted in developing web applications using .NET Framework and jQuery
+• Fixed bugs reported by QA team and end users
+• Created SQL queries and stored procedures
+• Learned modern development practices and frameworks
+• Contributed to team knowledge sharing sessions
+
+EDUCATION
+Bachelor of Science in Computer Science
+Boston University | Boston, MA | 2018
+Relevant Coursework: Web Development, Database Systems, Software Engineering, Algorithms
+
+CERTIFICATIONS
+• Microsoft Certified: Azure Fundamentals (2022)
+• React - The Complete Guide (Udemy) (2021)
+
+PROJECTS
+
+Task Management Application
+• Built full-stack task management app with .NET Core API and React frontend
+• Implemented real-time updates using SignalR
+• Features include task assignment, comments, file uploads, and notifications
+• Deployed to Azure with SQL Database and Blob Storage
+
+E-Learning Platform
+• Developed online learning platform with video streaming and progress tracking
+• Implemented course catalog, user enrollment, and quiz system
+• Used Entity Framework Core with Code-First migrations
+• Created responsive UI with React and Bootstrap
+
+Healthcare Appointment System
+• Built appointment scheduling system for medical clinic
+• Integrated calendar functionality and email notifications
+• Implemented role-based access control (RBAC)
+• Used Azure AD for authentication
+
+ADDITIONAL INFORMATION
+Languages: English (Native), Spanish (Conversational)
+Interests: Open source contributions, tech blogging, attending developer meetups
+Volunteer: Coding mentor for Girls Who Code Boston chapter

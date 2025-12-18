@@ -1,0 +1,86 @@
+SARAH CHEN
+.NET Tech Lead / Software Architect
+
+San Francisco, CA | (415) 555-8765 | sarah.chen@email.com | github.com/sarachen
+
+PROFESSIONAL SUMMARY
+Accomplished .NET Tech Lead with 10+ years of experience in software development and 4+ years leading technical teams. Expert in designing scalable microservices architectures, cloud-native applications, and driving technical excellence. Passionate about mentoring developers and implementing best practices.
+
+CORE COMPETENCIES
+Leadership: Technical Team Leadership, Mentoring, Architecture Design, Stakeholder Management
+Technologies: C#, .NET 6/7, ASP.NET Core, Microservices, Event-Driven Architecture, CQRS, DDD
+Cloud & Infrastructure: Azure (Expert), AWS, Docker, Kubernetes, Terraform, Azure DevOps
+Databases: SQL Server, PostgreSQL, MongoDB, Cosmos DB, Redis, Elasticsearch
+Message Brokers: RabbitMQ, Azure Service Bus, Apache Kafka
+Practices: CI/CD, TDD, Clean Architecture, SOLID Principles, Agile/Scrum, DevOps
+
+PROFESSIONAL EXPERIENCE
+
+.NET Tech Lead | CloudScale Technologies | San Francisco, CA
+August 2019 - Present
+• Lead team of 8 developers building cloud-native SaaS platform serving 2M+ users
+• Designed and implemented event-driven microservices architecture using .NET Core and Azure Service Bus
+• Architected CQRS pattern with Event Sourcing for high-throughput transaction processing
+• Reduced infrastructure costs by 40% through optimization and cloud resource management
+• Established coding standards, CI/CD practices, and automated testing achieving 90% code coverage
+• Implemented Domain-Driven Design principles improving code maintainability and reducing technical debt
+• Mentored 5 developers to senior level, conducting regular 1-on-1s and technical training sessions
+• Collaborated with product managers to define technical roadmap and prioritize features
+• Introduced Kubernetes for container orchestration, improving deployment flexibility and scalability
+• Implemented observability stack (Application Insights, ELK) for monitoring and troubleshooting
+
+Senior .NET Developer | FinTech Innovations | San Francisco, CA
+January 2017 - July 2019
+• Developed high-performance trading platform processing 100K+ transactions per day
+• Implemented microservices using .NET Core, Docker, and Azure Kubernetes Service
+• Designed RESTful and GraphQL APIs for internal and external consumption
+• Optimized database performance resulting in 50% faster query execution
+• Implemented OAuth 2.0 and OpenID Connect for secure authentication
+• Led migration from monolithic architecture to microservices, improving team velocity by 35%
+• Conducted technical interviews and participated in hiring process
+
+.NET Developer | Enterprise Solutions Group | Seattle, WA
+March 2014 - December 2016
+• Developed enterprise applications using ASP.NET MVC, Web API, and Entity Framework
+• Implemented integration with third-party APIs and payment gateways
+• Created automated deployment scripts using PowerShell and Azure DevOps
+• Participated in architecture discussions and technical decision-making
+• Improved application performance through caching strategies and code optimization
+
+Junior Developer | TechStart Inc. | Seattle, WA
+June 2012 - February 2014
+• Developed web applications using ASP.NET and SQL Server
+• Fixed bugs and implemented enhancements based on user requirements
+• Participated in Agile ceremonies and sprint planning
+• Created unit tests and performed code reviews
+
+EDUCATION
+Master of Science in Computer Science
+Stanford University | Stanford, CA | 2012
+Specialization: Distributed Systems and Cloud Computing
+
+Bachelor of Science in Computer Engineering  
+University of California, Berkeley | Berkeley, CA | 2010
+Magna Cum Laude
+
+CERTIFICATIONS
+• Microsoft Certified: Azure Solutions Architect Expert (2023)
+• Microsoft Certified: DevOps Engineer Expert (2022)
+• Certified Kubernetes Administrator (CKA) (2022)
+• AWS Certified Solutions Architect – Associate (2021)
+
+PUBLICATIONS & SPEAKING
+• "Designing Scalable Microservices with .NET" - Tech Conference 2023 (Speaker)
+• "Event-Driven Architecture Patterns" - Medium Blog (Author)
+• Contributor to open-source .NET libraries on GitHub
+
+NOTABLE PROJECTS
+Payment Processing Platform
+• Architected distributed payment system handling $50M+ monthly transactions
+• Implemented saga pattern for distributed transactions with compensation logic
+• Achieved 99.99% uptime with zero data loss
+
+Real-Time Analytics Engine
+• Built real-time data processing pipeline using .NET, Kafka, and Elasticsearch
+• Processed 1M+ events per minute with sub-second latency
+• Implemented machine learning integration for predictive analytics

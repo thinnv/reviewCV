@@ -1,0 +1,43 @@
+SENIOR .NET DEVELOPER
+
+Company: TechCorp Solutions
+Location: Remote / Hybrid
+Employment Type: Full-time
+Salary Range: $120,000 - $160,000
+
+ABOUT THE ROLE:
+We are seeking an experienced Senior .NET Developer to join our growing engineering team. You will be responsible for designing, developing, and maintaining enterprise-level applications using .NET technologies.
+
+REQUIRED SKILLS:
+- 5+ years of experience with C# and .NET Framework/.NET Core
+- Strong experience with ASP.NET Core, Web API, and MVC
+- Proficiency in Entity Framework Core and SQL Server
+- Experience with microservices architecture
+- Knowledge of RESTful API design and implementation
+- Strong understanding of SOLID principles and design patterns
+- Experience with Azure cloud services
+- Proficient in Git and CI/CD pipelines
+
+PREFERRED SKILLS:
+- Experience with Docker and Kubernetes
+- Knowledge of Angular or React for front-end integration
+- Familiarity with Azure DevOps
+- Experience with message queues (RabbitMQ, Azure Service Bus)
+- Understanding of Domain-Driven Design (DDD)
+- Experience with unit testing (xUnit, NUnit, Moq)
+
+RESPONSIBILITIES:
+- Design and develop scalable .NET applications
+- Write clean, maintainable, and efficient code
+- Participate in code reviews and mentor junior developers
+- Collaborate with cross-functional teams
+- Troubleshoot and resolve application issues
+- Contribute to technical architecture decisions
+- Implement best practices and coding standards
+
+QUALIFICATIONS:
+- Bachelor's degree in Computer Science or related field
+- 5+ years of professional software development experience
+- Strong problem-solving and analytical skills
+- Excellent communication and teamwork abilities
+- Experience working in Agile/Scrum environments

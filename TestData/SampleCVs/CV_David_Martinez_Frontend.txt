@@ -1,0 +1,92 @@
+DAVID MARTINEZ
+Senior Front-End Developer
+
+Austin, TX | (512) 555-2468 | david.martinez@email.com | portfolio: davidmartinez.dev
+
+PROFESSIONAL SUMMARY
+Creative and detail-oriented Senior Front-End Developer with 6+ years of experience building responsive, accessible, and high-performance web applications. Expert in React.js ecosystem, TypeScript, and modern CSS. Passionate about creating exceptional user experiences and writing clean, maintainable code.
+
+TECHNICAL SKILLS
+Core: JavaScript (ES6+), TypeScript, HTML5, CSS3, Responsive Design
+Frameworks: React.js, Next.js, Redux, React Query, Zustand
+Styling: Tailwind CSS, Styled-Components, CSS Modules, SASS/SCSS, Material-UI, Ant Design
+Testing: Jest, React Testing Library, Cypress, Playwright
+Tools & Build: Webpack, Vite, npm/yarn, Git, GitHub Actions, GitLab CI
+APIs: RESTful APIs, GraphQL, Apollo Client, Axios
+Other: Accessibility (WCAG 2.1), SEO, Web Performance Optimization, Figma, Adobe XD
+
+PROFESSIONAL EXPERIENCE
+
+Senior Front-End Developer | WebFlow Innovations | Austin, TX
+February 2021 - Present
+• Lead front-end development for SaaS platform with 100K+ active users
+• Architected and implemented component library using React, TypeScript, and Storybook, increasing development velocity by 40%
+• Optimized application performance achieving 95+ Lighthouse scores across all metrics
+• Implemented server-side rendering with Next.js improving SEO and initial load time by 60%
+• Mentored 3 junior developers through code reviews, pair programming, and technical guidance
+• Integrated GraphQL with Apollo Client for efficient data fetching and caching
+• Collaborated with UX team to implement pixel-perfect, accessible designs
+• Established front-end best practices and coding standards for the team
+• Reduced bundle size by 45% through code splitting and lazy loading techniques
+
+Front-End Developer | DigitalCraft Studios | Austin, TX
+June 2019 - January 2021
+• Developed responsive web applications using React.js and Redux
+• Built reusable UI components following atomic design principles
+• Implemented state management solutions using Redux and Context API
+• Integrated RESTful APIs and handled asynchronous operations
+• Ensured cross-browser compatibility and mobile responsiveness
+• Wrote comprehensive unit and integration tests achieving 85% coverage
+• Participated in Agile ceremonies and sprint planning
+• Improved website accessibility to WCAG 2.1 AA standards
+
+Junior Front-End Developer | CreativeTech Solutions | Dallas, TX
+January 2018 - May 2019
+• Developed interactive web pages using HTML, CSS, and JavaScript
+• Implemented designs from Figma and Adobe XD mockups
+• Fixed bugs and implemented feature requests
+• Collaborated with backend developers for API integration
+• Participated in daily standups and sprint retrospectives
+• Learned React.js and modern development workflows
+
+EDUCATION
+Bachelor of Science in Web Design and Interactive Media
+University of Texas at Austin | Austin, TX | 2017
+GPA: 3.8/4.0
+
+CERTIFICATIONS
+• Meta Front-End Developer Professional Certificate (2023)
+• Advanced React Patterns (Epic React by Kent C. Dodds) (2022)
+
+NOTABLE PROJECTS
+
+E-Commerce Platform Redesign
+• Led front-end redesign of e-commerce site serving 500K+ monthly visitors
+• Implemented Next.js with ISR (Incremental Static Regeneration) for optimal performance
+• Integrated Stripe payment system and shopping cart functionality
+• Achieved 99.8% crash-free rate and 4.8/5 user satisfaction rating
+
+Real-Time Collaboration Tool
+• Built real-time document collaboration feature using React and WebSockets
+• Implemented operational transformation for concurrent editing
+• Created rich text editor with custom toolbar and keyboard shortcuts
+• Handled conflict resolution and offline synchronization
+
+Design System Implementation
+• Created comprehensive design system with 50+ reusable components
+• Implemented theming support with CSS variables and styled-components
+• Documented components in Storybook with interactive examples
+• Reduced design-to-development handoff time by 50%
+
+OPEN SOURCE CONTRIBUTIONS
+• Contributor to React ecosystem libraries (react-hook-form, framer-motion)
+• Maintainer of personal NPM package for form validation (5K+ weekly downloads)
+• Active participant in front-end community forums and discussions
+
+ADDITIONAL SKILLS
+• Strong understanding of web performance optimization techniques
+• Experience with A/B testing and analytics integration (Google Analytics, Mixpanel)
+• Knowledge of SEO best practices and Core Web Vitals
+• Excellent visual design sense and attention to detail
+• Strong collaboration and communication skills
+• Experience with Agile/Scrum methodologies

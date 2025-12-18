@@ -1,0 +1,84 @@
+JAMES WILSON
+Mid-Level Frontend Developer
+
+New York, NY | (212) 555-4892 | james.wilson@email.com | linkedin.com/in/jameswilson
+
+PROFESSIONAL SUMMARY
+Enthusiastic Frontend Developer with 4 years of experience creating responsive and user-friendly web applications. Skilled in React, JavaScript, and modern CSS frameworks. Quick learner with strong attention to detail and passion for clean code.
+
+TECHNICAL SKILLS
+Languages: JavaScript, TypeScript, HTML5, CSS3
+Frameworks & Libraries: React.js, Next.js, Vue.js, jQuery
+State Management: Redux, Context API, Recoil
+Styling: Tailwind CSS, Bootstrap, Styled-Components, SASS
+Testing: Jest, Enzyme, Cypress
+Tools: Git, npm/yarn, Webpack, ESLint, Prettier, Figma
+Other: RESTful APIs, Responsive Design, Cross-Browser Compatibility, Agile
+
+PROFESSIONAL EXPERIENCE
+
+Frontend Developer | WebSolutions Co. | New York, NY
+August 2021 - Present
+• Develop and maintain React applications for multiple client projects
+• Build responsive layouts using Tailwind CSS and mobile-first approach
+• Implement state management with Redux for complex applications
+• Integrate APIs and handle data fetching with Axios and React Query
+• Write unit tests using Jest and React Testing Library
+• Collaborate with designers to implement UI/UX designs
+• Participate in code reviews and provide constructive feedback
+• Fix bugs and optimize component rendering performance
+
+Junior Frontend Developer | Digital Agency NYC | New York, NY
+June 2020 - July 2021
+• Developed landing pages and marketing websites using React and Vue.js
+• Implemented designs from Figma mockups with pixel-perfect accuracy
+• Ensured cross-browser compatibility across Chrome, Firefox, Safari, and Edge
+• Used Git for version control and collaborated via GitHub
+• Participated in daily standups and sprint retrospectives
+• Learned TypeScript and integrated it into projects
+
+Web Developer Intern | Creative Studios | Brooklyn, NY
+June 2019 - May 2020
+• Assisted in developing websites using HTML, CSS, and JavaScript
+• Made updates to existing websites based on client feedback
+• Tested websites across different devices and browsers
+• Learned React.js and modern development workflows
+• Collaborated with team members on various projects
+
+EDUCATION
+Bachelor of Arts in Digital Media
+New York University | New York, NY | 2019
+GPA: 3.5/4.0
+
+PROJECTS
+
+Personal Blog Platform
+• Built blogging platform using Next.js with static generation
+• Implemented markdown support for blog posts
+• Created custom syntax highlighting for code blocks
+• Deployed to Vercel with automatic deployments from GitHub
+
+Recipe Sharing App
+• Developed recipe sharing application with React and Firebase
+• Implemented user authentication and profile management
+• Created search and filter functionality for recipes
+• Used Cloud Firestore for data storage
+
+Weather Dashboard
+• Built weather application using React and OpenWeather API
+• Implemented geolocation for automatic location detection
+• Created responsive design with weather animations
+• Added favorites list with localStorage persistence
+
+COURSES & LEARNING
+• Modern React with Redux (Udemy - Stephen Grider)
+• JavaScript: The Complete Guide (Udemy - Maximilian Schwarzmüller)
+• CSS - The Complete Guide (Udemy)
+• freeCodeCamp Responsive Web Design Certification
+
+SKILLS & INTERESTS
+• Passionate about web accessibility and semantic HTML
+• Interest in web performance optimization
+• Enjoy contributing to open-source projects
+• Active member of local JavaScript meetup group
+• Continuously learning new technologies and frameworks

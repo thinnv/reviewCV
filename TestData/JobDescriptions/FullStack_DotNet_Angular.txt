@@ -1,0 +1,46 @@
+FULL STACK DEVELOPER (.NET + ANGULAR)
+
+Company: CloudTech Systems
+Location: Austin, TX / Remote
+Employment Type: Full-time
+Salary Range: $100,000 - $135,000
+
+ABOUT THE ROLE:
+We're seeking a talented Full Stack Developer to work on our enterprise applications. You'll work across the entire technology stack, building robust backends with .NET and modern frontends with Angular.
+
+REQUIRED SKILLS:
+- 4+ years of full-stack development experience
+- Strong experience with C# and .NET Core/.NET 6+
+- Proficiency in Angular (version 12+) and TypeScript
+- Experience with RESTful API design and development
+- Knowledge of Entity Framework Core and SQL Server
+- Experience with responsive web design and CSS frameworks
+- Understanding of authentication and authorization (JWT, OAuth)
+- Proficiency in Git version control
+
+PREFERRED SKILLS:
+- Experience with Azure cloud services
+- Knowledge of SignalR for real-time features
+- Familiarity with Docker and container orchestration
+- Experience with automated testing (xUnit, Jasmine, Karma)
+- Knowledge of RxJS and reactive programming
+- Experience with NgRx or other state management
+- Understanding of microservices architecture
+- Familiarity with Azure DevOps or similar CI/CD tools
+
+RESPONSIBILITIES:
+- Design and develop full-stack applications
+- Build RESTful APIs using ASP.NET Core
+- Create responsive user interfaces with Angular
+- Write unit and integration tests
+- Optimize application performance
+- Collaborate with team members and stakeholders
+- Participate in Agile ceremonies
+- Document technical specifications
+
+QUALIFICATIONS:
+- Bachelor's degree in Computer Science or equivalent
+- 4+ years of professional development experience
+- Strong problem-solving abilities
+- Good communication skills
+- Experience with Agile/Scrum methodologies
